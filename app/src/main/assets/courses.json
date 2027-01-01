@@ -1,0 +1,2563 @@
+{
+ "attribution": "© OpenStreetMap contributors (ODbL 1.0) via OpenGolfAPI",
+ "source": "OpenGolfAPI / OpenStreetMap (ODbL 1.0)",
+ "version": 1,
+ "regions": [
+  "LA",
+  "Orange County",
+  "Inland Empire",
+  "San Diego",
+  "Palm Springs",
+  "Central Coast",
+  "Monterey",
+  "Bay Area",
+  "Sacramento",
+  "Ventura"
+ ],
+ "courses": [
+  {
+   "id": "rancho-park-golf-course",
+   "name": "Rancho Park Golf Course",
+   "city": "Los Angeles",
+   "region": "LA",
+   "holes": 18,
+   "par": 71,
+   "tees": [
+    {
+     "name": "Black",
+     "yards": 6839,
+     "rating": 72.8,
+     "slope": 130
+    },
+    {
+     "name": "Blue",
+     "yards": 6419,
+     "rating": 70.9,
+     "slope": 125
+    },
+    {
+     "name": "White",
+     "yards": 6036,
+     "rating": 69.1,
+     "slope": 121
+    },
+    {
+     "name": "Yellow",
+     "yards": 5644,
+     "rating": 67.1,
+     "slope": 116
+    }
+   ],
+   "holeInfo": [
+    {
+     "hole": 1,
+     "par": 4,
+     "yards": 344,
+     "si": 7
+    },
+    {
+     "hole": 2,
+     "par": 4,
+     "yards": 403,
+     "si": null
+    },
+    {
+     "hole": 3,
+     "par": 3,
+     "yards": 141,
+     "si": null
+    },
+    {
+     "hole": 4,
+     "par": 5,
+     "yards": 469,
+     "si": null
+    },
+    {
+     "hole": 5,
+     "par": 4,
+     "yards": 356,
+     "si": null
+    },
+    {
+     "hole": 6,
+     "par": 4,
+     "yards": 360,
+     "si": null
+    },
+    {
+     "hole": 7,
+     "par": 4,
+     "yards": 337,
+     "si": null
+    },
+    {
+     "hole": 8,
+     "par": 3,
+     "yards": 168,
+     "si": null
+    },
+    {
+     "hole": 9,
+     "par": 4,
+     "yards": 366,
+     "si": null
+    },
+    {
+     "hole": 10,
+     "par": 4,
+     "yards": 354,
+     "si": null
+    },
+    {
+     "hole": 11,
+     "par": 4,
+     "yards": 411,
+     "si": null
+    },
+    {
+     "hole": 12,
+     "par": 3,
+     "yards": 170,
+     "si": null
+    },
+    {
+     "hole": 13,
+     "par": 4,
+     "yards": 357,
+     "si": null
+    },
+    {
+     "hole": 14,
+     "par": 4,
+     "yards": 335,
+     "si": null
+    },
+    {
+     "hole": 15,
+     "par": 4,
+     "yards": 381,
+     "si": null
+    },
+    {
+     "hole": 16,
+     "par": 3,
+     "yards": 157,
+     "si": null
+    },
+    {
+     "hole": 17,
+     "par": 5,
+     "yards": 475,
+     "si": null
+    },
+    {
+     "hole": 18,
+     "par": 5,
+     "yards": 452,
+     "si": null
+    }
+   ]
+  },
+  {
+   "id": "hansen-dam-golf-course",
+   "name": "Hansen Dam Golf Course",
+   "city": "Pacoima",
+   "region": "LA",
+   "holes": 18,
+   "par": 72,
+   "tees": [],
+   "holeInfo": []
+  },
+  {
+   "id": "griffith-park-wilson-golf-course",
+   "name": "Griffith Park Wilson Golf Course",
+   "city": "Los Angeles",
+   "region": "LA",
+   "holes": 18,
+   "par": 72,
+   "tees": [],
+   "holeInfo": []
+  },
+  {
+   "id": "griffith-park-harding-golf-course",
+   "name": "Griffith Park Harding Golf Course",
+   "city": "Los Angeles",
+   "region": "LA",
+   "holes": 18,
+   "par": 72,
+   "tees": [],
+   "holeInfo": []
+  },
+  {
+   "id": "griffith-park-roosevelt-golf-course",
+   "name": "Griffith Park Roosevelt Golf Course",
+   "city": "Los Angeles",
+   "region": "LA",
+   "holes": 9,
+   "par": 33,
+   "tees": [],
+   "holeInfo": []
+  },
+  {
+   "id": "woodley-lakes-golf-course",
+   "name": "Woodley Lakes Golf Course",
+   "city": "Van Nuys",
+   "region": "LA",
+   "holes": 18,
+   "par": 72,
+   "tees": [],
+   "holeInfo": []
+  },
+  {
+   "id": "balboa-golf-course",
+   "name": "Balboa Golf Course",
+   "city": "Encino",
+   "region": "LA",
+   "holes": 18,
+   "par": 72,
+   "tees": [],
+   "holeInfo": []
+  },
+  {
+   "id": "encino-golf-course",
+   "name": "Encino Golf Course",
+   "city": "Encino",
+   "region": "LA",
+   "holes": 18,
+   "par": 71,
+   "tees": [],
+   "holeInfo": []
+  },
+  {
+   "id": "brookside-golf-club-course-1",
+   "name": "Brookside Golf Club — Course 1",
+   "city": "Pasadena",
+   "region": "LA",
+   "holes": 18,
+   "par": 72,
+   "tees": [],
+   "holeInfo": []
+  },
+  {
+   "id": "brookside-golf-club-course-2",
+   "name": "Brookside Golf Club — Course 2",
+   "city": "Pasadena",
+   "region": "LA",
+   "holes": 18,
+   "par": 70,
+   "tees": [],
+   "holeInfo": []
+  },
+  {
+   "id": "eaton-canyon-golf-course",
+   "name": "Eaton Canyon Golf Course",
+   "city": "Pasadena",
+   "region": "LA",
+   "holes": 9,
+   "par": 34,
+   "tees": [],
+   "holeInfo": []
+  },
+  {
+   "id": "debell-golf-club",
+   "name": "DeBell Golf Club",
+   "city": "Burbank",
+   "region": "LA",
+   "holes": 18,
+   "par": 71,
+   "tees": [],
+   "holeInfo": []
+  },
+  {
+   "id": "chevy-chase-country-club",
+   "name": "Chevy Chase Country Club",
+   "city": "Glendale",
+   "region": "LA",
+   "holes": 18,
+   "par": 72,
+   "tees": [],
+   "holeInfo": []
+  },
+  {
+   "id": "scholl-canyon-golf-course",
+   "name": "Scholl Canyon Golf Course",
+   "city": "Glendale",
+   "region": "LA",
+   "holes": 18,
+   "par": 61,
+   "tees": [],
+   "holeInfo": []
+  },
+  {
+   "id": "verdugo-hills-golf-course",
+   "name": "Verdugo Hills Golf Course",
+   "city": "Tujunga",
+   "region": "LA",
+   "holes": 18,
+   "par": 70,
+   "tees": [],
+   "holeInfo": []
+  },
+  {
+   "id": "penmar-golf-course",
+   "name": "Penmar Golf Course",
+   "city": "Venice",
+   "region": "LA",
+   "holes": 9,
+   "par": 33,
+   "tees": [],
+   "holeInfo": []
+  },
+  {
+   "id": "chester-washington-golf-course",
+   "name": "Chester Washington Golf Course",
+   "city": "Los Angeles",
+   "region": "LA",
+   "holes": 18,
+   "par": 70,
+   "tees": [],
+   "holeInfo": []
+  },
+  {
+   "id": "maggie-hathaway-golf-course",
+   "name": "Maggie Hathaway Golf Course",
+   "city": "Los Angeles",
+   "region": "LA",
+   "holes": 9,
+   "par": 27,
+   "tees": [],
+   "holeInfo": []
+  },
+  {
+   "id": "alondra-park-golf-course",
+   "name": "Alondra Park Golf Course",
+   "city": "Lawndale",
+   "region": "LA",
+   "holes": 18,
+   "par": 70,
+   "tees": [],
+   "holeInfo": []
+  },
+  {
+   "id": "the-links-at-victoria-golf-course",
+   "name": "The Links at Victoria Golf Course",
+   "city": "Carson",
+   "region": "LA",
+   "holes": 18,
+   "par": 72,
+   "tees": [],
+   "holeInfo": []
+  },
+  {
+   "id": "dominguez-hills-golf-course",
+   "name": "Dominguez Hills Golf Course",
+   "city": "Carson",
+   "region": "LA",
+   "holes": 18,
+   "par": 70,
+   "tees": [],
+   "holeInfo": []
+  },
+  {
+   "id": "lakewood-golf-course",
+   "name": "Lakewood Golf Course",
+   "city": "Lakewood",
+   "region": "LA",
+   "holes": 18,
+   "par": 72,
+   "tees": [],
+   "holeInfo": []
+  },
+  {
+   "id": "recreation-park-golf-course-18",
+   "name": "Recreation Park Golf Course 18",
+   "city": "Long Beach",
+   "region": "LA",
+   "holes": 18,
+   "par": 72,
+   "tees": [],
+   "holeInfo": []
+  },
+  {
+   "id": "el-dorado-park-golf-course",
+   "name": "El Dorado Park Golf Course",
+   "city": "Long Beach",
+   "region": "LA",
+   "holes": 18,
+   "par": 72,
+   "tees": [],
+   "holeInfo": []
+  },
+  {
+   "id": "heartwell-golf-course",
+   "name": "Heartwell Golf Course",
+   "city": "Long Beach",
+   "region": "LA",
+   "holes": 18,
+   "par": 61,
+   "tees": [],
+   "holeInfo": []
+  },
+  {
+   "id": "skylinks-at-long-beach",
+   "name": "Skylinks at Long Beach",
+   "city": "Long Beach",
+   "region": "LA",
+   "holes": 18,
+   "par": 72,
+   "tees": [],
+   "holeInfo": []
+  },
+  {
+   "id": "bixby-village-golf-course",
+   "name": "Bixby Village Golf Course",
+   "city": "Long Beach",
+   "region": "LA",
+   "holes": 9,
+   "par": 34,
+   "tees": [],
+   "holeInfo": []
+  },
+  {
+   "id": "los-verdes-golf-course",
+   "name": "Los Verdes Golf Course",
+   "city": "Rancho Palos Verdes",
+   "region": "LA",
+   "holes": 18,
+   "par": 71,
+   "tees": [],
+   "holeInfo": []
+  },
+  {
+   "id": "whittier-narrows-golf-course",
+   "name": "Whittier Narrows Golf Course",
+   "city": "Rosemead",
+   "region": "LA",
+   "holes": 18,
+   "par": 72,
+   "tees": [],
+   "holeInfo": []
+  },
+  {
+   "id": "monterey-park-golf-club",
+   "name": "Monterey Park Golf Club",
+   "city": "Monterey Park",
+   "region": "LA",
+   "holes": 18,
+   "par": 62,
+   "tees": [],
+   "holeInfo": []
+  },
+  {
+   "id": "alhambra-municipal-golf-course",
+   "name": "Alhambra Municipal Golf Course",
+   "city": "Alhambra",
+   "region": "LA",
+   "holes": 18,
+   "par": 71,
+   "tees": [],
+   "holeInfo": []
+  },
+  {
+   "id": "pico-rivera-golf-course",
+   "name": "Pico Rivera Golf Course",
+   "city": "Pico Rivera",
+   "region": "LA",
+   "holes": 9,
+   "par": 33,
+   "tees": [],
+   "holeInfo": []
+  },
+  {
+   "id": "santa-anita-golf-course",
+   "name": "Santa Anita Golf Course",
+   "city": "Arcadia",
+   "region": "LA",
+   "holes": 18,
+   "par": 71,
+   "tees": [],
+   "holeInfo": []
+  },
+  {
+   "id": "angeles-national-golf-club",
+   "name": "Angeles National Golf Club",
+   "city": "Sunland",
+   "region": "LA",
+   "holes": 18,
+   "par": 72,
+   "tees": [],
+   "holeInfo": []
+  },
+  {
+   "id": "robinson-ranch-golf-club",
+   "name": "Robinson Ranch Golf Club",
+   "city": "Santa Clarita",
+   "region": "LA",
+   "holes": 18,
+   "par": 72,
+   "tees": [],
+   "holeInfo": []
+  },
+  {
+   "id": "anaheim-hills-golf-course",
+   "name": "Anaheim Hills Golf Course",
+   "city": "Anaheim",
+   "region": "Orange County",
+   "holes": 18,
+   "par": 71,
+   "tees": [],
+   "holeInfo": []
+  },
+  {
+   "id": "coyote-hills-golf-course",
+   "name": "Coyote Hills Golf Course",
+   "city": "Fullerton",
+   "region": "Orange County",
+   "holes": 18,
+   "par": 71,
+   "tees": [],
+   "holeInfo": []
+  },
+  {
+   "id": "fullerton-golf-course",
+   "name": "Fullerton Golf Course",
+   "city": "Fullerton",
+   "region": "Orange County",
+   "holes": 18,
+   "par": 70,
+   "tees": [],
+   "holeInfo": []
+  },
+  {
+   "id": "brea-creek-golf-course",
+   "name": "Brea Creek Golf Course",
+   "city": "Brea",
+   "region": "Orange County",
+   "holes": 9,
+   "par": 33,
+   "tees": [],
+   "holeInfo": []
+  },
+  {
+   "id": "river-view-golf-course",
+   "name": "River View Golf Course",
+   "city": "Santa Ana",
+   "region": "Orange County",
+   "holes": 18,
+   "par": 70,
+   "tees": [],
+   "holeInfo": []
+  },
+  {
+   "id": "willowick-golf-course",
+   "name": "Willowick Golf Course",
+   "city": "Santa Ana",
+   "region": "Orange County",
+   "holes": 18,
+   "par": 70,
+   "tees": [],
+   "holeInfo": []
+  },
+  {
+   "id": "david-l-baker-memorial-golf-course",
+   "name": "David L. Baker Memorial Golf Course",
+   "city": "Fountain Valley",
+   "region": "Orange County",
+   "holes": 18,
+   "par": 70,
+   "tees": [],
+   "holeInfo": []
+  },
+  {
+   "id": "mile-square-golf-course-classic",
+   "name": "Mile Square Golf Course — Classic",
+   "city": "Fountain Valley",
+   "region": "Orange County",
+   "holes": 18,
+   "par": 72,
+   "tees": [],
+   "holeInfo": []
+  },
+  {
+   "id": "mile-square-golf-course-players",
+   "name": "Mile Square Golf Course — Players",
+   "city": "Fountain Valley",
+   "region": "Orange County",
+   "holes": 18,
+   "par": 72,
+   "tees": [],
+   "holeInfo": []
+  },
+  {
+   "id": "costa-mesa-golf-and-country-club-los-lagos",
+   "name": "Costa Mesa Golf & Country Club — Los Lagos",
+   "city": "Costa Mesa",
+   "region": "Orange County",
+   "holes": 18,
+   "par": 71,
+   "tees": [],
+   "holeInfo": []
+  },
+  {
+   "id": "costa-mesa-golf-and-country-club-mesa-linda",
+   "name": "Costa Mesa Golf & Country Club — Mesa Linda",
+   "city": "Costa Mesa",
+   "region": "Orange County",
+   "holes": 18,
+   "par": 70,
+   "tees": [],
+   "holeInfo": []
+  },
+  {
+   "id": "monarch-beach-golf-links",
+   "name": "Monarch Beach Golf Links",
+   "city": "Dana Point",
+   "region": "Orange County",
+   "holes": 18,
+   "par": 70,
+   "tees": [],
+   "holeInfo": []
+  },
+  {
+   "id": "san-clemente-municipal-golf-course",
+   "name": "San Clemente Municipal Golf Course",
+   "city": "San Clemente",
+   "region": "Orange County",
+   "holes": 18,
+   "par": 72,
+   "tees": [],
+   "holeInfo": []
+  },
+  {
+   "id": "shorecliffs-golf-club",
+   "name": "Shorecliffs Golf Club",
+   "city": "San Clemente",
+   "region": "Orange County",
+   "holes": 18,
+   "par": 70,
+   "tees": [],
+   "holeInfo": []
+  },
+  {
+   "id": "the-ranch-at-laguna-beach",
+   "name": "The Ranch at Laguna Beach",
+   "city": "Laguna Beach",
+   "region": "Orange County",
+   "holes": 18,
+   "par": 71,
+   "tees": [],
+   "holeInfo": []
+  },
+  {
+   "id": "strawberry-farms-golf-club",
+   "name": "Strawberry Farms Golf Club",
+   "city": "Irvine",
+   "region": "Orange County",
+   "holes": 18,
+   "par": 71,
+   "tees": [],
+   "holeInfo": []
+  },
+  {
+   "id": "oak-creek-golf-club",
+   "name": "Oak Creek Golf Club",
+   "city": "Irvine",
+   "region": "Orange County",
+   "holes": 18,
+   "par": 71,
+   "tees": [],
+   "holeInfo": []
+  },
+  {
+   "id": "rancho-san-joaquin-golf-course",
+   "name": "Rancho San Joaquin Golf Course",
+   "city": "Irvine",
+   "region": "Orange County",
+   "holes": 18,
+   "par": 72,
+   "tees": [],
+   "holeInfo": []
+  },
+  {
+   "id": "tustin-ranch-golf-club",
+   "name": "Tustin Ranch Golf Club",
+   "city": "Tustin",
+   "region": "Orange County",
+   "holes": 18,
+   "par": 72,
+   "tees": [],
+   "holeInfo": []
+  },
+  {
+   "id": "newport-beach-golf-course",
+   "name": "Newport Beach Golf Course",
+   "city": "Newport Beach",
+   "region": "Orange County",
+   "holes": 9,
+   "par": 34,
+   "tees": [],
+   "holeInfo": []
+  },
+  {
+   "id": "pelican-hill-golf-club-ocean-north",
+   "name": "Pelican Hill Golf Club — Ocean North",
+   "city": "Newport Coast",
+   "region": "Orange County",
+   "holes": 18,
+   "par": 71,
+   "tees": [],
+   "holeInfo": []
+  },
+  {
+   "id": "pelican-hill-golf-club-ocean-south",
+   "name": "Pelican Hill Golf Club — Ocean South",
+   "city": "Newport Coast",
+   "region": "Orange County",
+   "holes": 18,
+   "par": 71,
+   "tees": [],
+   "holeInfo": []
+  },
+  {
+   "id": "oak-quarry-golf-club",
+   "name": "Oak Quarry Golf Club",
+   "city": "Riverside",
+   "region": "Inland Empire",
+   "holes": 18,
+   "par": 72,
+   "tees": [],
+   "holeInfo": []
+  },
+  {
+   "id": "goose-creek-golf-club",
+   "name": "Goose Creek Golf Club",
+   "city": "Jurupa Valley",
+   "region": "Inland Empire",
+   "holes": 18,
+   "par": 71,
+   "tees": [],
+   "holeInfo": []
+  },
+  {
+   "id": "dos-lagos-golf-course",
+   "name": "Dos Lagos Golf Course",
+   "city": "Corona",
+   "region": "Inland Empire",
+   "holes": 18,
+   "par": 70,
+   "tees": [],
+   "holeInfo": []
+  },
+  {
+   "id": "eagle-glen-golf-club",
+   "name": "Eagle Glen Golf Club",
+   "city": "Corona",
+   "region": "Inland Empire",
+   "holes": 18,
+   "par": 72,
+   "tees": [],
+   "holeInfo": []
+  },
+  {
+   "id": "hidden-valley-golf-club",
+   "name": "Hidden Valley Golf Club",
+   "city": "Norco",
+   "region": "Inland Empire",
+   "holes": 18,
+   "par": 72,
+   "tees": [],
+   "holeInfo": []
+  },
+  {
+   "id": "the-general-old-golf-course",
+   "name": "The General Old Golf Course",
+   "city": "Riverside",
+   "region": "Inland Empire",
+   "holes": 18,
+   "par": 72,
+   "tees": [],
+   "holeInfo": []
+  },
+  {
+   "id": "jurupa-hills-country-club",
+   "name": "Jurupa Hills Country Club",
+   "city": "Riverside",
+   "region": "Inland Empire",
+   "holes": 18,
+   "par": 71,
+   "tees": [],
+   "holeInfo": []
+  },
+  {
+   "id": "fairmount-park-golf-course",
+   "name": "Fairmount Park Golf Course",
+   "city": "Riverside",
+   "region": "Inland Empire",
+   "holes": 9,
+   "par": 34,
+   "tees": [],
+   "holeInfo": []
+  },
+  {
+   "id": "sierra-lakes-golf-club",
+   "name": "Sierra Lakes Golf Club",
+   "city": "Fontana",
+   "region": "Inland Empire",
+   "holes": 18,
+   "par": 72,
+   "tees": [],
+   "holeInfo": []
+  },
+  {
+   "id": "mountain-meadows-golf-course",
+   "name": "Mountain Meadows Golf Course",
+   "city": "Pomona",
+   "region": "Inland Empire",
+   "holes": 18,
+   "par": 72,
+   "tees": [],
+   "holeInfo": []
+  },
+  {
+   "id": "marshall-canyon-golf-course",
+   "name": "Marshall Canyon Golf Course",
+   "city": "La Verne",
+   "region": "Inland Empire",
+   "holes": 18,
+   "par": 72,
+   "tees": [],
+   "holeInfo": []
+  },
+  {
+   "id": "san-bernardino-golf-club",
+   "name": "San Bernardino Golf Club",
+   "city": "San Bernardino",
+   "region": "Inland Empire",
+   "holes": 18,
+   "par": 72,
+   "tees": [],
+   "holeInfo": []
+  },
+  {
+   "id": "el-prado-golf-course-butterfield",
+   "name": "El Prado Golf Course — Butterfield",
+   "city": "Chino",
+   "region": "Inland Empire",
+   "holes": 18,
+   "par": 72,
+   "tees": [],
+   "holeInfo": []
+  },
+  {
+   "id": "el-prado-golf-course-chino-creek",
+   "name": "El Prado Golf Course — Chino Creek",
+   "city": "Chino",
+   "region": "Inland Empire",
+   "holes": 18,
+   "par": 72,
+   "tees": [],
+   "holeInfo": []
+  },
+  {
+   "id": "apple-valley-golf-course",
+   "name": "Apple Valley Golf Course",
+   "city": "Apple Valley",
+   "region": "Inland Empire",
+   "holes": 18,
+   "par": 72,
+   "tees": [],
+   "holeInfo": []
+  },
+  {
+   "id": "green-tree-golf-course",
+   "name": "Green Tree Golf Course",
+   "city": "Victorville",
+   "region": "Inland Empire",
+   "holes": 18,
+   "par": 72,
+   "tees": [],
+   "holeInfo": []
+  },
+  {
+   "id": "spring-valley-lake-country-club",
+   "name": "Spring Valley Lake Country Club",
+   "city": "Victorville",
+   "region": "Inland Empire",
+   "holes": 18,
+   "par": 72,
+   "tees": [],
+   "holeInfo": []
+  },
+  {
+   "id": "yucaipa-valley-golf-club",
+   "name": "Yucaipa Valley Golf Club",
+   "city": "Yucaipa",
+   "region": "Inland Empire",
+   "holes": 18,
+   "par": 72,
+   "tees": [],
+   "holeInfo": []
+  },
+  {
+   "id": "torrey-pines-golf-course-north",
+   "name": "Torrey Pines Golf Course — North",
+   "city": "La Jolla",
+   "region": "San Diego",
+   "holes": 18,
+   "par": 72,
+   "tees": [],
+   "holeInfo": []
+  },
+  {
+   "id": "torrey-pines-golf-course-south",
+   "name": "Torrey Pines Golf Course — South",
+   "city": "La Jolla",
+   "region": "San Diego",
+   "holes": 18,
+   "par": 72,
+   "tees": [],
+   "holeInfo": []
+  },
+  {
+   "id": "balboa-park-golf-course",
+   "name": "Balboa Park Golf Course",
+   "city": "San Diego",
+   "region": "San Diego",
+   "holes": 18,
+   "par": 72,
+   "tees": [],
+   "holeInfo": []
+  },
+  {
+   "id": "coronado-golf-course",
+   "name": "Coronado Golf Course",
+   "city": "Coronado",
+   "region": "San Diego",
+   "holes": 18,
+   "par": 72,
+   "tees": [],
+   "holeInfo": []
+  },
+  {
+   "id": "riverwalk-golf-club",
+   "name": "Riverwalk Golf Club",
+   "city": "San Diego",
+   "region": "San Diego",
+   "holes": 18,
+   "par": 72,
+   "tees": [],
+   "holeInfo": []
+  },
+  {
+   "id": "mission-trails-golf-course",
+   "name": "Mission Trails Golf Course",
+   "city": "San Diego",
+   "region": "San Diego",
+   "holes": 18,
+   "par": 72,
+   "tees": [],
+   "holeInfo": []
+  },
+  {
+   "id": "chula-vista-golf-course",
+   "name": "Chula Vista Golf Course",
+   "city": "Bonita",
+   "region": "San Diego",
+   "holes": 18,
+   "par": 72,
+   "tees": [],
+   "holeInfo": []
+  },
+  {
+   "id": "national-city-golf-course",
+   "name": "National City Golf Course",
+   "city": "National City",
+   "region": "San Diego",
+   "holes": 18,
+   "par": 68,
+   "tees": [],
+   "holeInfo": []
+  },
+  {
+   "id": "carlton-oaks-golf-club",
+   "name": "Carlton Oaks Golf Club",
+   "city": "Santee",
+   "region": "San Diego",
+   "holes": 18,
+   "par": 72,
+   "tees": [],
+   "holeInfo": []
+  },
+  {
+   "id": "singing-hills-golf-resort-oak-glen",
+   "name": "Singing Hills Golf Resort — Oak Glen",
+   "city": "El Cajon",
+   "region": "San Diego",
+   "holes": 18,
+   "par": 72,
+   "tees": [],
+   "holeInfo": []
+  },
+  {
+   "id": "singing-hills-golf-resort-willow-glen",
+   "name": "Singing Hills Golf Resort — Willow Glen",
+   "city": "El Cajon",
+   "region": "San Diego",
+   "holes": 18,
+   "par": 72,
+   "tees": [],
+   "holeInfo": []
+  },
+  {
+   "id": "cottonwood-golf-club-lakes",
+   "name": "Cottonwood Golf Club — Lakes",
+   "city": "El Cajon",
+   "region": "San Diego",
+   "holes": 18,
+   "par": 72,
+   "tees": [],
+   "holeInfo": []
+  },
+  {
+   "id": "steele-canyon-golf-club",
+   "name": "Steele Canyon Golf Club",
+   "city": "Jamul",
+   "region": "San Diego",
+   "holes": 18,
+   "par": 72,
+   "tees": [],
+   "holeInfo": []
+  },
+  {
+   "id": "maderas-golf-club",
+   "name": "Maderas Golf Club",
+   "city": "Poway",
+   "region": "San Diego",
+   "holes": 18,
+   "par": 72,
+   "tees": [],
+   "holeInfo": []
+  },
+  {
+   "id": "stoneridge-country-club",
+   "name": "StoneRidge Country Club",
+   "city": "Poway",
+   "region": "San Diego",
+   "holes": 18,
+   "par": 72,
+   "tees": [],
+   "holeInfo": []
+  },
+  {
+   "id": "twin-oaks-golf-course",
+   "name": "Twin Oaks Golf Course",
+   "city": "San Marcos",
+   "region": "San Diego",
+   "holes": 18,
+   "par": 72,
+   "tees": [],
+   "holeInfo": []
+  },
+  {
+   "id": "st-mark-golf-club",
+   "name": "St. Mark Golf Club",
+   "city": "San Marcos",
+   "region": "San Diego",
+   "holes": 18,
+   "par": 72,
+   "tees": [],
+   "holeInfo": []
+  },
+  {
+   "id": "encinitas-ranch-golf-course",
+   "name": "Encinitas Ranch Golf Course",
+   "city": "Encinitas",
+   "region": "San Diego",
+   "holes": 18,
+   "par": 72,
+   "tees": [],
+   "holeInfo": []
+  },
+  {
+   "id": "the-crossings-at-carlsbad",
+   "name": "The Crossings at Carlsbad",
+   "city": "Carlsbad",
+   "region": "San Diego",
+   "holes": 18,
+   "par": 72,
+   "tees": [],
+   "holeInfo": []
+  },
+  {
+   "id": "aviara-golf-club",
+   "name": "Aviara Golf Club",
+   "city": "Carlsbad",
+   "region": "San Diego",
+   "holes": 18,
+   "par": 72,
+   "tees": [],
+   "holeInfo": []
+  },
+  {
+   "id": "oceanside-municipal-golf-course",
+   "name": "Oceanside Municipal Golf Course",
+   "city": "Oceanside",
+   "region": "San Diego",
+   "holes": 18,
+   "par": 72,
+   "tees": [],
+   "holeInfo": []
+  },
+  {
+   "id": "arrowood-golf-course",
+   "name": "Arrowood Golf Course",
+   "city": "Oceanside",
+   "region": "San Diego",
+   "holes": 18,
+   "par": 72,
+   "tees": [],
+   "holeInfo": []
+  },
+  {
+   "id": "goat-hill-park",
+   "name": "Goat Hill Park",
+   "city": "Oceanside",
+   "region": "San Diego",
+   "holes": 18,
+   "par": 65,
+   "tees": [],
+   "holeInfo": []
+  },
+  {
+   "id": "pala-mesa-resort",
+   "name": "Pala Mesa Resort",
+   "city": "Fallbrook",
+   "region": "San Diego",
+   "holes": 18,
+   "par": 72,
+   "tees": [],
+   "holeInfo": []
+  },
+  {
+   "id": "san-vicente-golf-resort",
+   "name": "San Vicente Golf Resort",
+   "city": "Ramona",
+   "region": "San Diego",
+   "holes": 18,
+   "par": 72,
+   "tees": [],
+   "holeInfo": []
+  },
+  {
+   "id": "mt-woodson-golf-club",
+   "name": "Mt. Woodson Golf Club",
+   "city": "Ramona",
+   "region": "San Diego",
+   "holes": 18,
+   "par": 70,
+   "tees": [],
+   "holeInfo": []
+  },
+  {
+   "id": "native-oaks-golf-club",
+   "name": "Native Oaks Golf Club",
+   "city": "Valley Center",
+   "region": "San Diego",
+   "holes": 18,
+   "par": 72,
+   "tees": [],
+   "holeInfo": []
+  },
+  {
+   "id": "indian-wells-golf-resort-players-course",
+   "name": "Indian Wells Golf Resort — Players Course",
+   "city": "Indian Wells",
+   "region": "Palm Springs",
+   "holes": 18,
+   "par": 72,
+   "tees": [],
+   "holeInfo": []
+  },
+  {
+   "id": "indian-wells-golf-resort-celebrity-course",
+   "name": "Indian Wells Golf Resort — Celebrity Course",
+   "city": "Indian Wells",
+   "region": "Palm Springs",
+   "holes": 18,
+   "par": 72,
+   "tees": [],
+   "holeInfo": []
+  },
+  {
+   "id": "pga-west-stadium-course",
+   "name": "PGA WEST — Stadium Course",
+   "city": "La Quinta",
+   "region": "Palm Springs",
+   "holes": 18,
+   "par": 72,
+   "tees": [],
+   "holeInfo": []
+  },
+  {
+   "id": "pga-west-nicklaus-tournament-course",
+   "name": "PGA WEST — Nicklaus Tournament Course",
+   "city": "La Quinta",
+   "region": "Palm Springs",
+   "holes": 18,
+   "par": 72,
+   "tees": [],
+   "holeInfo": []
+  },
+  {
+   "id": "pga-west-greg-norman-course",
+   "name": "PGA WEST — Greg Norman Course",
+   "city": "La Quinta",
+   "region": "Palm Springs",
+   "holes": 18,
+   "par": 72,
+   "tees": [],
+   "holeInfo": []
+  },
+  {
+   "id": "pga-west-pete-dye-dunes-course",
+   "name": "PGA WEST — Pete Dye Dunes Course",
+   "city": "La Quinta",
+   "region": "Palm Springs",
+   "holes": 18,
+   "par": 72,
+   "tees": [],
+   "holeInfo": []
+  },
+  {
+   "id": "pga-west-mountain-course",
+   "name": "PGA WEST — Mountain Course",
+   "city": "La Quinta",
+   "region": "Palm Springs",
+   "holes": 18,
+   "par": 72,
+   "tees": [],
+   "holeInfo": []
+  },
+  {
+   "id": "silverrock-resort",
+   "name": "SilverRock Resort",
+   "city": "La Quinta",
+   "region": "Palm Springs",
+   "holes": 18,
+   "par": 72,
+   "tees": [],
+   "holeInfo": []
+  },
+  {
+   "id": "la-quinta-resort-and-club-mountain-course",
+   "name": "La Quinta Resort & Club — Mountain Course",
+   "city": "La Quinta",
+   "region": "Palm Springs",
+   "holes": 18,
+   "par": 72,
+   "tees": [],
+   "holeInfo": []
+  },
+  {
+   "id": "la-quinta-resort-and-club-dunes-course",
+   "name": "La Quinta Resort & Club — Dunes Course",
+   "city": "La Quinta",
+   "region": "Palm Springs",
+   "holes": 18,
+   "par": 72,
+   "tees": [],
+   "holeInfo": []
+  },
+  {
+   "id": "the-classic-club",
+   "name": "The Classic Club",
+   "city": "Palm Desert",
+   "region": "Palm Springs",
+   "holes": 18,
+   "par": 72,
+   "tees": [],
+   "holeInfo": []
+  },
+  {
+   "id": "desert-willow-golf-resort-firecliff",
+   "name": "Desert Willow Golf Resort — Firecliff",
+   "city": "Palm Desert",
+   "region": "Palm Springs",
+   "holes": 18,
+   "par": 72,
+   "tees": [],
+   "holeInfo": []
+  },
+  {
+   "id": "desert-willow-golf-resort-mountain-view",
+   "name": "Desert Willow Golf Resort — Mountain View",
+   "city": "Palm Desert",
+   "region": "Palm Springs",
+   "holes": 18,
+   "par": 72,
+   "tees": [],
+   "holeInfo": []
+  },
+  {
+   "id": "marriott-s-shadow-ridge-golf-club",
+   "name": "Marriott's Shadow Ridge Golf Club",
+   "city": "Palm Desert",
+   "region": "Palm Springs",
+   "holes": 18,
+   "par": 71,
+   "tees": [],
+   "holeInfo": []
+  },
+  {
+   "id": "rancho-las-palmas-country-club",
+   "name": "Rancho Las Palmas Country Club",
+   "city": "Rancho Mirage",
+   "region": "Palm Springs",
+   "holes": 18,
+   "par": 72,
+   "tees": [],
+   "holeInfo": []
+  },
+  {
+   "id": "mission-hills-country-club-dinah-shore-tournament-course",
+   "name": "Mission Hills Country Club — Dinah Shore Tournament Course",
+   "city": "Rancho Mirage",
+   "region": "Palm Springs",
+   "holes": 18,
+   "par": 72,
+   "tees": [],
+   "holeInfo": []
+  },
+  {
+   "id": "the-westin-rancho-mirage-golf-resort",
+   "name": "The Westin Rancho Mirage Golf Resort",
+   "city": "Rancho Mirage",
+   "region": "Palm Springs",
+   "holes": 18,
+   "par": 71,
+   "tees": [],
+   "holeInfo": []
+  },
+  {
+   "id": "tahquitz-creek-golf-resort-legend",
+   "name": "Tahquitz Creek Golf Resort — Legend",
+   "city": "Palm Springs",
+   "region": "Palm Springs",
+   "holes": 18,
+   "par": 72,
+   "tees": [],
+   "holeInfo": []
+  },
+  {
+   "id": "tahquitz-creek-golf-resort-resort",
+   "name": "Tahquitz Creek Golf Resort — Resort",
+   "city": "Palm Springs",
+   "region": "Palm Springs",
+   "holes": 18,
+   "par": 72,
+   "tees": [],
+   "holeInfo": []
+  },
+  {
+   "id": "indian-canyons-golf-resort-south",
+   "name": "Indian Canyons Golf Resort — South",
+   "city": "Palm Springs",
+   "region": "Palm Springs",
+   "holes": 18,
+   "par": 72,
+   "tees": [],
+   "holeInfo": []
+  },
+  {
+   "id": "indian-canyons-golf-resort-north",
+   "name": "Indian Canyons Golf Resort — North",
+   "city": "Palm Springs",
+   "region": "Palm Springs",
+   "holes": 18,
+   "par": 72,
+   "tees": [],
+   "holeInfo": []
+  },
+  {
+   "id": "escena-golf-club",
+   "name": "Escena Golf Club",
+   "city": "Palm Springs",
+   "region": "Palm Springs",
+   "holes": 18,
+   "par": 72,
+   "tees": [],
+   "holeInfo": []
+  },
+  {
+   "id": "cathedral-canyon-golf-club",
+   "name": "Cathedral Canyon Golf Club",
+   "city": "Cathedral City",
+   "region": "Palm Springs",
+   "holes": 18,
+   "par": 72,
+   "tees": [],
+   "holeInfo": []
+  },
+  {
+   "id": "date-palm-country-club",
+   "name": "Date Palm Country Club",
+   "city": "Cathedral City",
+   "region": "Palm Springs",
+   "holes": 18,
+   "par": 70,
+   "tees": [],
+   "holeInfo": []
+  },
+  {
+   "id": "cimarron-golf-resort-boulder",
+   "name": "Cimarron Golf Resort — Boulder",
+   "city": "Cathedral City",
+   "region": "Palm Springs",
+   "holes": 18,
+   "par": 72,
+   "tees": [],
+   "holeInfo": []
+  },
+  {
+   "id": "desert-dunes-golf-club",
+   "name": "Desert Dunes Golf Club",
+   "city": "Desert Hot Springs",
+   "region": "Palm Springs",
+   "holes": 18,
+   "par": 72,
+   "tees": [],
+   "holeInfo": []
+  },
+  {
+   "id": "mission-lakes-country-club",
+   "name": "Mission Lakes Country Club",
+   "city": "Desert Hot Springs",
+   "region": "Palm Springs",
+   "holes": 18,
+   "par": 71,
+   "tees": [],
+   "holeInfo": []
+  },
+  {
+   "id": "eagle-falls-golf-course",
+   "name": "Eagle Falls Golf Course",
+   "city": "Indio",
+   "region": "Palm Springs",
+   "holes": 18,
+   "par": 72,
+   "tees": [],
+   "holeInfo": []
+  },
+  {
+   "id": "indian-palms-country-club",
+   "name": "Indian Palms Country Club",
+   "city": "Indio",
+   "region": "Palm Springs",
+   "holes": 18,
+   "par": 72,
+   "tees": [],
+   "holeInfo": []
+  },
+  {
+   "id": "terra-lago-golf-club-north",
+   "name": "Terra Lago Golf Club — North",
+   "city": "Indio",
+   "region": "Palm Springs",
+   "holes": 18,
+   "par": 72,
+   "tees": [],
+   "holeInfo": []
+  },
+  {
+   "id": "terra-lago-golf-club-south",
+   "name": "Terra Lago Golf Club — South",
+   "city": "Indio",
+   "region": "Palm Springs",
+   "holes": 18,
+   "par": 72,
+   "tees": [],
+   "holeInfo": []
+  },
+  {
+   "id": "mountain-vista-golf-club-santa-rosa",
+   "name": "Mountain Vista Golf Club — Santa Rosa",
+   "city": "Palm Desert",
+   "region": "Palm Springs",
+   "holes": 18,
+   "par": 72,
+   "tees": [],
+   "holeInfo": []
+  },
+  {
+   "id": "palm-desert-resort-country-club",
+   "name": "Palm Desert Resort Country Club",
+   "city": "Palm Desert",
+   "region": "Palm Springs",
+   "holes": 18,
+   "par": 72,
+   "tees": [],
+   "holeInfo": []
+  },
+  {
+   "id": "shadow-hills-golf-club-north",
+   "name": "Shadow Hills Golf Club — North",
+   "city": "Indio",
+   "region": "Palm Springs",
+   "holes": 18,
+   "par": 72,
+   "tees": [],
+   "holeInfo": []
+  },
+  {
+   "id": "morro-bay-golf-course",
+   "name": "Morro Bay Golf Course",
+   "city": "Morro Bay",
+   "region": "Central Coast",
+   "holes": 18,
+   "par": 72,
+   "tees": [],
+   "holeInfo": []
+  },
+  {
+   "id": "dairy-creek-golf-course",
+   "name": "Dairy Creek Golf Course",
+   "city": "San Luis Obispo",
+   "region": "Central Coast",
+   "holes": 18,
+   "par": 70,
+   "tees": [],
+   "holeInfo": []
+  },
+  {
+   "id": "laguna-lake-golf-course",
+   "name": "Laguna Lake Golf Course",
+   "city": "San Luis Obispo",
+   "region": "Central Coast",
+   "holes": 9,
+   "par": 36,
+   "tees": [],
+   "holeInfo": []
+  },
+  {
+   "id": "sea-pines-golf-resort",
+   "name": "Sea Pines Golf Resort",
+   "city": "Los Osos",
+   "region": "Central Coast",
+   "holes": 9,
+   "par": 35,
+   "tees": [],
+   "holeInfo": []
+  },
+  {
+   "id": "avila-beach-golf-resort",
+   "name": "Avila Beach Golf Resort",
+   "city": "Avila Beach",
+   "region": "Central Coast",
+   "holes": 18,
+   "par": 71,
+   "tees": [],
+   "holeInfo": []
+  },
+  {
+   "id": "cypress-ridge-golf-course",
+   "name": "Cypress Ridge Golf Course",
+   "city": "Arroyo Grande",
+   "region": "Central Coast",
+   "holes": 18,
+   "par": 72,
+   "tees": [],
+   "holeInfo": []
+  },
+  {
+   "id": "blacklake-golf-resort",
+   "name": "Blacklake Golf Resort",
+   "city": "Nipomo",
+   "region": "Central Coast",
+   "holes": 18,
+   "par": 72,
+   "tees": [],
+   "holeInfo": []
+  },
+  {
+   "id": "monarch-dunes-golf-club",
+   "name": "Monarch Dunes Golf Club",
+   "city": "Nipomo",
+   "region": "Central Coast",
+   "holes": 18,
+   "par": 71,
+   "tees": [],
+   "holeInfo": []
+  },
+  {
+   "id": "rancho-maria-golf-club",
+   "name": "Rancho Maria Golf Club",
+   "city": "Santa Maria",
+   "region": "Central Coast",
+   "holes": 18,
+   "par": 72,
+   "tees": [],
+   "holeInfo": []
+  },
+  {
+   "id": "santa-barbara-golf-club",
+   "name": "Santa Barbara Golf Club",
+   "city": "Santa Barbara",
+   "region": "Central Coast",
+   "holes": 18,
+   "par": 70,
+   "tees": [],
+   "holeInfo": []
+  },
+  {
+   "id": "sandpiper-golf-club",
+   "name": "Sandpiper Golf Club",
+   "city": "Goleta",
+   "region": "Central Coast",
+   "holes": 18,
+   "par": 72,
+   "tees": [],
+   "holeInfo": []
+  },
+  {
+   "id": "glen-annie-golf-club",
+   "name": "Glen Annie Golf Club",
+   "city": "Goleta",
+   "region": "Central Coast",
+   "holes": 18,
+   "par": 71,
+   "tees": [],
+   "holeInfo": []
+  },
+  {
+   "id": "twin-lakes-golf-course",
+   "name": "Twin Lakes Golf Course",
+   "city": "Santa Barbara",
+   "region": "Central Coast",
+   "holes": 9,
+   "par": 35,
+   "tees": [],
+   "holeInfo": []
+  },
+  {
+   "id": "hunter-ranch-golf-course",
+   "name": "Hunter Ranch Golf Course",
+   "city": "Paso Robles",
+   "region": "Central Coast",
+   "holes": 18,
+   "par": 72,
+   "tees": [],
+   "holeInfo": []
+  },
+  {
+   "id": "paso-robles-golf-club",
+   "name": "Paso Robles Golf Club",
+   "city": "Paso Robles",
+   "region": "Central Coast",
+   "holes": 18,
+   "par": 72,
+   "tees": [],
+   "holeInfo": []
+  },
+  {
+   "id": "chalk-mountain-golf-course",
+   "name": "Chalk Mountain Golf Course",
+   "city": "Atascadero",
+   "region": "Central Coast",
+   "holes": 18,
+   "par": 72,
+   "tees": [],
+   "holeInfo": []
+  },
+  {
+   "id": "la-purisima-golf-course",
+   "name": "La Purisima Golf Course",
+   "city": "Lompoc",
+   "region": "Central Coast",
+   "holes": 18,
+   "par": 72,
+   "tees": [],
+   "holeInfo": []
+  },
+  {
+   "id": "pebble-beach-golf-links",
+   "name": "Pebble Beach Golf Links",
+   "city": "Pebble Beach",
+   "region": "Monterey",
+   "holes": 18,
+   "par": 72,
+   "tees": [],
+   "holeInfo": []
+  },
+  {
+   "id": "spyglass-hill-golf-course",
+   "name": "Spyglass Hill Golf Course",
+   "city": "Pebble Beach",
+   "region": "Monterey",
+   "holes": 18,
+   "par": 72,
+   "tees": [],
+   "holeInfo": []
+  },
+  {
+   "id": "the-links-at-spanish-bay",
+   "name": "The Links at Spanish Bay",
+   "city": "Pebble Beach",
+   "region": "Monterey",
+   "holes": 18,
+   "par": 72,
+   "tees": [],
+   "holeInfo": []
+  },
+  {
+   "id": "del-monte-golf-course",
+   "name": "Del Monte Golf Course",
+   "city": "Monterey",
+   "region": "Monterey",
+   "holes": 18,
+   "par": 72,
+   "tees": [],
+   "holeInfo": []
+  },
+  {
+   "id": "poppy-hills-golf-course",
+   "name": "Poppy Hills Golf Course",
+   "city": "Pebble Beach",
+   "region": "Monterey",
+   "holes": 18,
+   "par": 71,
+   "tees": [],
+   "holeInfo": []
+  },
+  {
+   "id": "pacific-grove-golf-links",
+   "name": "Pacific Grove Golf Links",
+   "city": "Pacific Grove",
+   "region": "Monterey",
+   "holes": 18,
+   "par": 70,
+   "tees": [],
+   "holeInfo": []
+  },
+  {
+   "id": "monterey-pines-golf-course",
+   "name": "Monterey Pines Golf Course",
+   "city": "Monterey",
+   "region": "Monterey",
+   "holes": 9,
+   "par": 35,
+   "tees": [],
+   "holeInfo": []
+  },
+  {
+   "id": "bayonet-golf-course",
+   "name": "Bayonet Golf Course",
+   "city": "Seaside",
+   "region": "Monterey",
+   "holes": 18,
+   "par": 72,
+   "tees": [],
+   "holeInfo": []
+  },
+  {
+   "id": "black-horse-golf-course",
+   "name": "Black Horse Golf Course",
+   "city": "Seaside",
+   "region": "Monterey",
+   "holes": 18,
+   "par": 72,
+   "tees": [],
+   "holeInfo": []
+  },
+  {
+   "id": "laguna-seca-golf-ranch",
+   "name": "Laguna Seca Golf Ranch",
+   "city": "Monterey",
+   "region": "Monterey",
+   "holes": 18,
+   "par": 71,
+   "tees": [],
+   "holeInfo": []
+  },
+  {
+   "id": "rancho-canada-golf-club",
+   "name": "Rancho Cañada Golf Club",
+   "city": "Carmel",
+   "region": "Monterey",
+   "holes": 18,
+   "par": 72,
+   "tees": [],
+   "holeInfo": []
+  },
+  {
+   "id": "carmel-valley-ranch",
+   "name": "Carmel Valley Ranch",
+   "city": "Carmel",
+   "region": "Monterey",
+   "holes": 18,
+   "par": 71,
+   "tees": [],
+   "holeInfo": []
+  },
+  {
+   "id": "quail-lodge-golf-club",
+   "name": "Quail Lodge Golf Club",
+   "city": "Carmel Valley",
+   "region": "Monterey",
+   "holes": 18,
+   "par": 72,
+   "tees": [],
+   "holeInfo": []
+  },
+  {
+   "id": "salinas-fairways-golf-course",
+   "name": "Salinas Fairways Golf Course",
+   "city": "Salinas",
+   "region": "Monterey",
+   "holes": 18,
+   "par": 72,
+   "tees": [],
+   "holeInfo": []
+  },
+  {
+   "id": "tpc-harding-park",
+   "name": "TPC Harding Park",
+   "city": "San Francisco",
+   "region": "Bay Area",
+   "holes": 18,
+   "par": 72,
+   "tees": [],
+   "holeInfo": []
+  },
+  {
+   "id": "presidio-golf-course",
+   "name": "Presidio Golf Course",
+   "city": "San Francisco",
+   "region": "Bay Area",
+   "holes": 18,
+   "par": 72,
+   "tees": [],
+   "holeInfo": []
+  },
+  {
+   "id": "lincoln-park-golf-course",
+   "name": "Lincoln Park Golf Course",
+   "city": "San Francisco",
+   "region": "Bay Area",
+   "holes": 18,
+   "par": 68,
+   "tees": [],
+   "holeInfo": []
+  },
+  {
+   "id": "gleneagles-international-golf-course",
+   "name": "Gleneagles International Golf Course",
+   "city": "San Francisco",
+   "region": "Bay Area",
+   "holes": 9,
+   "par": 33,
+   "tees": [],
+   "holeInfo": []
+  },
+  {
+   "id": "sharp-park-golf-course",
+   "name": "Sharp Park Golf Course",
+   "city": "Pacifica",
+   "region": "Bay Area",
+   "holes": 18,
+   "par": 72,
+   "tees": [],
+   "holeInfo": []
+  },
+  {
+   "id": "lake-chabot-golf-course",
+   "name": "Lake Chabot Golf Course",
+   "city": "Oakland",
+   "region": "Bay Area",
+   "holes": 18,
+   "par": 72,
+   "tees": [],
+   "holeInfo": []
+  },
+  {
+   "id": "metropolitan-golf-links",
+   "name": "Metropolitan Golf Links",
+   "city": "Oakland",
+   "region": "Bay Area",
+   "holes": 18,
+   "par": 70,
+   "tees": [],
+   "holeInfo": []
+  },
+  {
+   "id": "montclair-golf-course",
+   "name": "Montclair Golf Course",
+   "city": "Oakland",
+   "region": "Bay Area",
+   "holes": 9,
+   "par": 27,
+   "tees": [],
+   "holeInfo": []
+  },
+  {
+   "id": "corica-park-north-course",
+   "name": "Corica Park — North Course",
+   "city": "Alameda",
+   "region": "Bay Area",
+   "holes": 18,
+   "par": 72,
+   "tees": [],
+   "holeInfo": []
+  },
+  {
+   "id": "corica-park-south-course",
+   "name": "Corica Park — South Course",
+   "city": "Alameda",
+   "region": "Bay Area",
+   "holes": 18,
+   "par": 72,
+   "tees": [],
+   "holeInfo": []
+  },
+  {
+   "id": "monarch-bay-golf-club",
+   "name": "Monarch Bay Golf Club",
+   "city": "San Leandro",
+   "region": "Bay Area",
+   "holes": 18,
+   "par": 72,
+   "tees": [],
+   "holeInfo": []
+  },
+  {
+   "id": "skywest-golf-course",
+   "name": "Skywest Golf Course",
+   "city": "Hayward",
+   "region": "Bay Area",
+   "holes": 18,
+   "par": 72,
+   "tees": [],
+   "holeInfo": []
+  },
+  {
+   "id": "callippe-preserve-golf-course",
+   "name": "Callippe Preserve Golf Course",
+   "city": "Pleasanton",
+   "region": "Bay Area",
+   "holes": 18,
+   "par": 72,
+   "tees": [],
+   "holeInfo": []
+  },
+  {
+   "id": "poppy-ridge-golf-course",
+   "name": "Poppy Ridge Golf Course",
+   "city": "Livermore",
+   "region": "Bay Area",
+   "holes": 18,
+   "par": 72,
+   "tees": [],
+   "holeInfo": []
+  },
+  {
+   "id": "las-positas-golf-course",
+   "name": "Las Positas Golf Course",
+   "city": "Livermore",
+   "region": "Bay Area",
+   "holes": 18,
+   "par": 72,
+   "tees": [],
+   "holeInfo": []
+  },
+  {
+   "id": "wente-vineyards-golf-course",
+   "name": "Wente Vineyards Golf Course",
+   "city": "Livermore",
+   "region": "Bay Area",
+   "holes": 18,
+   "par": 72,
+   "tees": [],
+   "holeInfo": []
+  },
+  {
+   "id": "the-bridges-golf-club",
+   "name": "The Bridges Golf Club",
+   "city": "San Ramon",
+   "region": "Bay Area",
+   "holes": 18,
+   "par": 72,
+   "tees": [],
+   "holeInfo": []
+  },
+  {
+   "id": "boundary-oak-golf-course",
+   "name": "Boundary Oak Golf Course",
+   "city": "Walnut Creek",
+   "region": "Bay Area",
+   "holes": 18,
+   "par": 72,
+   "tees": [],
+   "holeInfo": []
+  },
+  {
+   "id": "diablo-creek-golf-course",
+   "name": "Diablo Creek Golf Course",
+   "city": "Concord",
+   "region": "Bay Area",
+   "holes": 18,
+   "par": 71,
+   "tees": [],
+   "holeInfo": []
+  },
+  {
+   "id": "lone-tree-golf-course",
+   "name": "Lone Tree Golf Course",
+   "city": "Antioch",
+   "region": "Bay Area",
+   "holes": 18,
+   "par": 72,
+   "tees": [],
+   "holeInfo": []
+  },
+  {
+   "id": "deer-ridge-golf-club",
+   "name": "Deer Ridge Golf Club",
+   "city": "Brentwood",
+   "region": "Bay Area",
+   "holes": 18,
+   "par": 72,
+   "tees": [],
+   "holeInfo": []
+  },
+  {
+   "id": "hiddenbrooke-golf-club",
+   "name": "Hiddenbrooke Golf Club",
+   "city": "Vallejo",
+   "region": "Bay Area",
+   "holes": 18,
+   "par": 72,
+   "tees": [],
+   "holeInfo": []
+  },
+  {
+   "id": "crystal-springs-golf-course",
+   "name": "Crystal Springs Golf Course",
+   "city": "Burlingame",
+   "region": "Bay Area",
+   "holes": 18,
+   "par": 72,
+   "tees": [],
+   "holeInfo": []
+  },
+  {
+   "id": "poplar-creek-golf-course",
+   "name": "Poplar Creek Golf Course",
+   "city": "San Mateo",
+   "region": "Bay Area",
+   "holes": 18,
+   "par": 70,
+   "tees": [],
+   "holeInfo": []
+  },
+  {
+   "id": "palo-alto-golf-course",
+   "name": "Palo Alto Golf Course",
+   "city": "Palo Alto",
+   "region": "Bay Area",
+   "holes": 18,
+   "par": 71,
+   "tees": [],
+   "holeInfo": []
+  },
+  {
+   "id": "shoreline-golf-links",
+   "name": "Shoreline Golf Links",
+   "city": "Mountain View",
+   "region": "Bay Area",
+   "holes": 18,
+   "par": 71,
+   "tees": [],
+   "holeInfo": []
+  },
+  {
+   "id": "sunnyvale-municipal-golf-course",
+   "name": "Sunnyvale Municipal Golf Course",
+   "city": "Sunnyvale",
+   "region": "Bay Area",
+   "holes": 18,
+   "par": 70,
+   "tees": [],
+   "holeInfo": []
+  },
+  {
+   "id": "santa-clara-golf-and-tennis-club",
+   "name": "Santa Clara Golf & Tennis Club",
+   "city": "Santa Clara",
+   "region": "Bay Area",
+   "holes": 18,
+   "par": 71,
+   "tees": [],
+   "holeInfo": []
+  },
+  {
+   "id": "pruneridge-golf-club",
+   "name": "Pruneridge Golf Club",
+   "city": "Santa Clara",
+   "region": "Bay Area",
+   "holes": 9,
+   "par": 31,
+   "tees": [],
+   "holeInfo": []
+  },
+  {
+   "id": "los-lagos-golf-course",
+   "name": "Los Lagos Golf Course",
+   "city": "San Jose",
+   "region": "Bay Area",
+   "holes": 18,
+   "par": 70,
+   "tees": [],
+   "holeInfo": []
+  },
+  {
+   "id": "san-jose-municipal-golf-course",
+   "name": "San Jose Municipal Golf Course",
+   "city": "San Jose",
+   "region": "Bay Area",
+   "holes": 18,
+   "par": 72,
+   "tees": [],
+   "holeInfo": []
+  },
+  {
+   "id": "cinnabar-hills-golf-club",
+   "name": "Cinnabar Hills Golf Club",
+   "city": "San Jose",
+   "region": "Bay Area",
+   "holes": 18,
+   "par": 72,
+   "tees": [],
+   "holeInfo": []
+  },
+  {
+   "id": "the-ranch-golf-club",
+   "name": "The Ranch Golf Club",
+   "city": "San Jose",
+   "region": "Bay Area",
+   "holes": 18,
+   "par": 72,
+   "tees": [],
+   "holeInfo": []
+  },
+  {
+   "id": "eagle-ridge-golf-club",
+   "name": "Eagle Ridge Golf Club",
+   "city": "Gilroy",
+   "region": "Bay Area",
+   "holes": 18,
+   "par": 72,
+   "tees": [],
+   "holeInfo": []
+  },
+  {
+   "id": "gilroy-golf-course",
+   "name": "Gilroy Golf Course",
+   "city": "Gilroy",
+   "region": "Bay Area",
+   "holes": 18,
+   "par": 70,
+   "tees": [],
+   "holeInfo": []
+  },
+  {
+   "id": "deep-cliff-golf-course",
+   "name": "Deep Cliff Golf Course",
+   "city": "Cupertino",
+   "region": "Bay Area",
+   "holes": 18,
+   "par": 60,
+   "tees": [],
+   "holeInfo": []
+  },
+  {
+   "id": "blackberry-farm-golf-course",
+   "name": "Blackberry Farm Golf Course",
+   "city": "Cupertino",
+   "region": "Bay Area",
+   "holes": 9,
+   "par": 29,
+   "tees": [],
+   "holeInfo": []
+  },
+  {
+   "id": "crow-canyon-country-club",
+   "name": "Crow Canyon Country Club",
+   "city": "Danville",
+   "region": "Bay Area",
+   "holes": 18,
+   "par": 72,
+   "tees": [],
+   "holeInfo": []
+  },
+  {
+   "id": "chardonnay-golf-club",
+   "name": "Chardonnay Golf Club",
+   "city": "Napa",
+   "region": "Bay Area",
+   "holes": 18,
+   "par": 72,
+   "tees": [],
+   "holeInfo": []
+  },
+  {
+   "id": "eagle-vines-golf-club",
+   "name": "Eagle Vines Golf Club",
+   "city": "Napa",
+   "region": "Bay Area",
+   "holes": 18,
+   "par": 72,
+   "tees": [],
+   "holeInfo": []
+  },
+  {
+   "id": "silverado-resort-north-course",
+   "name": "Silverado Resort — North Course",
+   "city": "Napa",
+   "region": "Bay Area",
+   "holes": 18,
+   "par": 72,
+   "tees": [],
+   "holeInfo": []
+  },
+  {
+   "id": "silverado-resort-south-course",
+   "name": "Silverado Resort — South Course",
+   "city": "Napa",
+   "region": "Bay Area",
+   "holes": 18,
+   "par": 72,
+   "tees": [],
+   "holeInfo": []
+  },
+  {
+   "id": "alister-mackenzie-golf-course",
+   "name": "Alister MacKenzie Golf Course",
+   "city": "Sacramento",
+   "region": "Sacramento",
+   "holes": 18,
+   "par": 72,
+   "tees": [],
+   "holeInfo": []
+  },
+  {
+   "id": "arcade-creek-golf-course",
+   "name": "Arcade Creek Golf Course",
+   "city": "Sacramento",
+   "region": "Sacramento",
+   "holes": 18,
+   "par": 72,
+   "tees": [],
+   "holeInfo": []
+  },
+  {
+   "id": "bing-maloney-golf-course",
+   "name": "Bing Maloney Golf Course",
+   "city": "Sacramento",
+   "region": "Sacramento",
+   "holes": 18,
+   "par": 72,
+   "tees": [],
+   "holeInfo": []
+  },
+  {
+   "id": "william-land-park-golf-course",
+   "name": "William Land Park Golf Course",
+   "city": "Sacramento",
+   "region": "Sacramento",
+   "holes": 9,
+   "par": 35,
+   "tees": [],
+   "holeInfo": []
+  },
+  {
+   "id": "bartley-cavanaugh-golf-course",
+   "name": "Bartley Cavanaugh Golf Course",
+   "city": "Sacramento",
+   "region": "Sacramento",
+   "holes": 18,
+   "par": 72,
+   "tees": [],
+   "holeInfo": []
+  },
+  {
+   "id": "ancil-hoffman-golf-course",
+   "name": "Ancil Hoffman Golf Course",
+   "city": "Carmichael",
+   "region": "Sacramento",
+   "holes": 18,
+   "par": 72,
+   "tees": [],
+   "holeInfo": []
+  },
+  {
+   "id": "cherry-island-golf-course",
+   "name": "Cherry Island Golf Course",
+   "city": "Elverta",
+   "region": "Sacramento",
+   "holes": 18,
+   "par": 72,
+   "tees": [],
+   "holeInfo": []
+  },
+  {
+   "id": "teal-bend-golf-club",
+   "name": "Teal Bend Golf Club",
+   "city": "Sacramento",
+   "region": "Sacramento",
+   "holes": 18,
+   "par": 72,
+   "tees": [],
+   "holeInfo": []
+  },
+  {
+   "id": "mather-golf-course",
+   "name": "Mather Golf Course",
+   "city": "Mather",
+   "region": "Sacramento",
+   "holes": 18,
+   "par": 72,
+   "tees": [],
+   "holeInfo": []
+  },
+  {
+   "id": "wildhawk-golf-club",
+   "name": "WildHawk Golf Club",
+   "city": "Sacramento",
+   "region": "Sacramento",
+   "holes": 18,
+   "par": 72,
+   "tees": [],
+   "holeInfo": []
+  },
+  {
+   "id": "north-ridge-country-club",
+   "name": "North Ridge Country Club",
+   "city": "Sacramento",
+   "region": "Sacramento",
+   "holes": 18,
+   "par": 72,
+   "tees": [],
+   "holeInfo": []
+  },
+  {
+   "id": "whitney-oaks-golf-club",
+   "name": "Whitney Oaks Golf Club",
+   "city": "Rocklin",
+   "region": "Sacramento",
+   "holes": 18,
+   "par": 72,
+   "tees": [],
+   "holeInfo": []
+  },
+  {
+   "id": "lincoln-hills-golf-club",
+   "name": "Lincoln Hills Golf Club",
+   "city": "Lincoln",
+   "region": "Sacramento",
+   "holes": 18,
+   "par": 72,
+   "tees": [],
+   "holeInfo": []
+  },
+  {
+   "id": "darkhorse-golf-club",
+   "name": "DarkHorse Golf Club",
+   "city": "Auburn",
+   "region": "Sacramento",
+   "holes": 18,
+   "par": 72,
+   "tees": [],
+   "holeInfo": []
+  },
+  {
+   "id": "the-ridge-golf-club",
+   "name": "The Ridge Golf Club",
+   "city": "Auburn",
+   "region": "Sacramento",
+   "holes": 18,
+   "par": 71,
+   "tees": [],
+   "holeInfo": []
+  },
+  {
+   "id": "davis-golf-course",
+   "name": "Davis Golf Course",
+   "city": "Davis",
+   "region": "Sacramento",
+   "holes": 9,
+   "par": 35,
+   "tees": [],
+   "holeInfo": []
+  },
+  {
+   "id": "castle-oaks-golf-club",
+   "name": "Castle Oaks Golf Club",
+   "city": "Ione",
+   "region": "Sacramento",
+   "holes": 18,
+   "par": 72,
+   "tees": [],
+   "holeInfo": []
+  },
+  {
+   "id": "emerald-lakes-golf-course",
+   "name": "Emerald Lakes Golf Course",
+   "city": "Elk Grove",
+   "region": "Sacramento",
+   "holes": 9,
+   "par": 34,
+   "tees": [],
+   "holeInfo": []
+  },
+  {
+   "id": "buenaventura-golf-course",
+   "name": "Buenaventura Golf Course",
+   "city": "Ventura",
+   "region": "Ventura",
+   "holes": 18,
+   "par": 70,
+   "tees": [],
+   "holeInfo": []
+  },
+  {
+   "id": "olivas-links-golf-course",
+   "name": "Olivas Links Golf Course",
+   "city": "Ventura",
+   "region": "Ventura",
+   "holes": 18,
+   "par": 72,
+   "tees": [],
+   "holeInfo": []
+  },
+  {
+   "id": "river-ridge-golf-club-victoria-lakes",
+   "name": "River Ridge Golf Club — Victoria Lakes",
+   "city": "Oxnard",
+   "region": "Ventura",
+   "holes": 18,
+   "par": 72,
+   "tees": [],
+   "holeInfo": []
+  },
+  {
+   "id": "river-ridge-golf-club-vineyard",
+   "name": "River Ridge Golf Club — Vineyard",
+   "city": "Oxnard",
+   "region": "Ventura",
+   "holes": 18,
+   "par": 72,
+   "tees": [],
+   "holeInfo": []
+  },
+  {
+   "id": "mountain-view-golf-course",
+   "name": "Mountain View Golf Course",
+   "city": "Santa Paula",
+   "region": "Ventura",
+   "holes": 18,
+   "par": 70,
+   "tees": [],
+   "holeInfo": []
+  },
+  {
+   "id": "soule-park-golf-course",
+   "name": "Soule Park Golf Course",
+   "city": "Ojai",
+   "region": "Ventura",
+   "holes": 18,
+   "par": 72,
+   "tees": [],
+   "holeInfo": []
+  },
+  {
+   "id": "rustic-canyon-golf-course",
+   "name": "Rustic Canyon Golf Course",
+   "city": "Moorpark",
+   "region": "Ventura",
+   "holes": 18,
+   "par": 72,
+   "tees": [],
+   "holeInfo": []
+  },
+  {
+   "id": "tierra-rejada-golf-club",
+   "name": "Tierra Rejada Golf Club",
+   "city": "Moorpark",
+   "region": "Ventura",
+   "holes": 18,
+   "par": 72,
+   "tees": [],
+   "holeInfo": []
+  },
+  {
+   "id": "simi-hills-golf-course",
+   "name": "Simi Hills Golf Course",
+   "city": "Simi Valley",
+   "region": "Ventura",
+   "holes": 18,
+   "par": 72,
+   "tees": [],
+   "holeInfo": []
+  },
+  {
+   "id": "sunset-hills-country-club",
+   "name": "Sunset Hills Country Club",
+   "city": "Thousand Oaks",
+   "region": "Ventura",
+   "holes": 18,
+   "par": 72,
+   "tees": [],
+   "holeInfo": []
+  },
+  {
+   "id": "los-robles-greens-golf-course",
+   "name": "Los Robles Greens Golf Course",
+   "city": "Thousand Oaks",
+   "region": "Ventura",
+   "holes": 18,
+   "par": 70,
+   "tees": [],
+   "holeInfo": []
+  },
+  {
+   "id": "westlake-golf-course",
+   "name": "Westlake Golf Course",
+   "city": "Westlake Village",
+   "region": "Ventura",
+   "holes": 9,
+   "par": 33,
+   "tees": [],
+   "holeInfo": []
+  },
+  {
+   "id": "moorpark-country-club-canyon-crest",
+   "name": "Moorpark Country Club — Canyon Crest",
+   "city": "Moorpark",
+   "region": "Ventura",
+   "holes": 18,
+   "par": 72,
+   "tees": [],
+   "holeInfo": []
+  },
+  {
+   "id": "elkins-ranch-golf-course",
+   "name": "Elkins Ranch Golf Course",
+   "city": "Fillmore",
+   "region": "Ventura",
+   "holes": 18,
+   "par": 72,
+   "tees": [],
+   "holeInfo": []
+  }
+ ]
+}
